@@ -10,7 +10,7 @@ Tenho conhecimentos básicos em Python, HTML e CSS, e utilizo ferramentas de Int
 - HTML e CSS
 - Lógica de programação
 - Banco de Dados
-- segurança da informação 
+- Segurança da informação 
 
 💻 Áreas de interesse
 
