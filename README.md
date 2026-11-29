@@ -1,16 +1,34 @@
-## Hi there 👋
+Olá! 👋
 
-<!--
-**thayssarabelo114-cloud/thayssarabelo114-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Análise e Desenvolvimento de Sistemas e estou construindo minha jornada na área de Tecnologia da Informação.
 
-Here are some ideas to get you started:
+Tenho conhecimentos básicos em Python, HTML e CSS, e utilizo ferramentas de Inteligência Artificial como apoio na criação de projetos, desenvolvimento de sites e aprendizado de novas tecnologias.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📚 Atualmente estudando
+
+- Python
+- HTML e CSS
+- Lógica de programação
+- Banco de Dados
+- segurança da informação 
+
+💻 Áreas de interesse
+
+- Cibersegurança
+- Banco de Dados
+- Inteligência Artificial
+
+🛠️ Tecnologias e ferramentas
+
+- Python (básico)
+- HTML (básico)
+- CSS (básico)
+- Inteligência Artificial como ferramenta de apoio
+
+🎯 Objetivo
+
+Desenvolver minhas habilidades na área de TI, adquirir experiência prática, criar projetos e aprender continuamente sobre tecnologia.
+
+---
+
+Sempre aprendendo e construindo novos projetos! 🚀
