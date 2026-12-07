@@ -37,20 +37,15 @@ Projeto acadêmico desenvolvido em colaboração, com foco no sistema operaciona
   <img src="https://img.shields.io/badge/Ver%20projeto-GitHub-181717?style=for-the-badge&logo=github" />
 </a>
 
-📬 Contato
+
+## 📬 Contato
 
 <p align="center">
+  <a href="mailto:Thayssafontes60@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
   <a href="https://github.com/thayssarabelo114-cloud">
     <img src="https://img.shields.io/badge/GitHub-Meu%20perfil-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
 
-🐍 Minhas contribuições
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/thayssarabelo114-cloud/thayssarabelo114-cloud/output/github-contribution-grid-snake.svg" alt="Animação das contribuições" />
-</p>
-
-<p align="center">
-  🌷 Aprendendo e evoluindo na tecnologia!
-</p>
