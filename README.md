@@ -1,4 +1,4 @@
-👋 Olá! Eu sou a Thayssa
+👋 Olá! Eu sou Thayssa
 
 <p align="center">
   Estudante de Análise e Desenvolvimento de Sistemas
