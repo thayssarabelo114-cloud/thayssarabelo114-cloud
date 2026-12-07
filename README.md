@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/ADS-Estudante-2E8B57?style=flat-square" />
   <img src="https://img.shields.io/badge/Tecnologia-Interesse-4682B4?style=flat-square" />
   <img src="https://img.shields.io/badge/Em%20aprendizado-✨-9370DB?style=flat-square" />
-</p>---
+</p>
 
 👩‍💻 Sobre mim
 
@@ -25,7 +25,7 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,html,css,git,github,vscode" />
-</p>---
+</p>
 
 📁 Projetos
 
@@ -35,7 +35,7 @@ Projeto acadêmico desenvolvido em colaboração, com foco no sistema operaciona
 
 <a href="https://github.com/thayssarabelo114-cloud/VoidLinux">
   <img src="https://img.shields.io/badge/Ver%20projeto-GitHub-181717?style=for-the-badge&logo=github" />
-</a>---
+</a>
 
 📬 Contato
 
@@ -43,13 +43,13 @@ Projeto acadêmico desenvolvido em colaboração, com foco no sistema operaciona
   <a href="https://github.com/thayssarabelo114-cloud">
     <img src="https://img.shields.io/badge/GitHub-Meu%20perfil-181717?style=for-the-badge&logo=github" />
   </a>
-</p>---
+</p>
 
 🐍 Minhas contribuições
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/thayssarabelo114-cloud/thayssarabelo114-cloud/output/github-contribution-grid-snake.svg" alt="Animação das contribuições" />
-</p>---
+</p>
 
 <p align="center">
   🌷 Aprendendo e evoluindo na tecnologia!
